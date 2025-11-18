@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+retell-sdk
+python-dotenv
+requests
+pymongo

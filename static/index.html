@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retell Web Call (FastAPI)</title>
+    <script type="module" src="client.js"></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background: #f4f4f9;
+        padding: 50px;
+      }
+      button {
+        padding: 12px 24px;
+        font-size: 16px;
+        margin: 10px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+      }
+      #startCallBtn {
+        background: #28a745;
+        color: white;
+      }
+      #endCallBtn {
+        background: #dc3545;
+        color: white;
+      }
+      #status {
+        margin-top: 20px;
+        font-size: 18px;
+        color: #333;
+      }
+      #duration {
+        margin-top: 10px;
+        font-size: 24px;
+        font-weight: bold;
+        color: #007bff;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🎧 Retell Web Call (Python + FastAPI)</h1>
+    <button id="startCallBtn">Start Call</button>
+    <button id="endCallBtn" disabled>End Call</button>
+    <p id="status">Click “Start Call” to begin.</p>
+    <p>Duration: <span id="duration">--:--</span></p>
+  </body>
+</html>
